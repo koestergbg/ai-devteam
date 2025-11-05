@@ -4,6 +4,78 @@ Use this template to capture the security posture of a feature or
 system.  A good threat model helps identify vulnerabilities early
 and drives effective mitigations.
 
+---
+
+## GUIDANCE (Remove this section when filling out)
+
+### When to Use This Template
+
+Create a threat model **before** implementing features that:
+* Accept external input (APIs, forms, file uploads)
+* Handle authentication or authorization
+* Process sensitive data (PII, payment info, credentials)
+* Integrate with third‑party services
+* Expose new attack surface
+* Involve security‑critical operations (password reset, privilege escalation)
+
+### How to Fill Out
+
+1. **Start with a diagram:** Visualize data flows and trust boundaries
+2. **Identify assets:** What valuable data or functionality needs protection?
+3. **List threats:** Use STRIDE to systematically consider threat categories
+4. **Assess risk:** Likelihood × Impact = Risk level (Low, Medium, High, Critical)
+5. **Define mitigations:** What controls prevent or reduce each threat?
+6. **Document residual risk:** What remains after mitigations?
+
+### Generic Example Threats by STRIDE Category
+
+**Spoofing:**
+* Attacker impersonates legitimate user (weak authentication)
+* Forged authentication tokens or session cookies
+* Email spoofing to trick users
+
+**Tampering:**
+* API requests modified in transit (no integrity protection)
+* SQL injection altering database records
+* Configuration files modified by unauthorized users
+
+**Repudiation:**
+* Actions performed without audit trail (no logging)
+* User denies making a purchase (no non‑repudiation mechanism)
+* Logs can be deleted by attackers
+
+**Information Disclosure:**
+* Sensitive data exposed in logs or error messages
+* Insecure direct object references (IDOR) leaking other users' data
+* Unencrypted data in transit or at rest
+
+**Denial of Service:**
+* API flooded with requests (no rate limiting)
+* Resource exhaustion (memory, disk, database connections)
+* Algorithmic complexity attacks (regex, large file processing)
+
+**Elevation of Privilege:**
+* Horizontal privilege escalation (accessing other users' resources)
+* Vertical privilege escalation (regular user gains admin access)
+* Missing authorization checks on endpoints
+
+### Common Mistakes to Avoid
+
+* ❌ Threat modeling after implementation (too late to fix architecture)
+* ❌ Treating it as a checkbox exercise (not actionable)
+* ❌ No follow‑up (threats identified but mitigations never implemented)
+* ❌ Too generic ("hackers might attack us") instead of specific threats
+* ❌ Ignoring supply chain threats (vulnerable dependencies)
+
+### Resources
+
+* STRIDE methodology (Microsoft)
+* OWASP Application Security Verification Standard (ASVS)
+* OWASP Top 10 (common vulnerabilities)
+* Your organization's security policies and standards
+
+---
+
 ## 1. System overview
 
 Provide a high‑level description of the system or feature being
