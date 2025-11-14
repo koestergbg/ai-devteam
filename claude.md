@@ -43,6 +43,13 @@ Claude or other assistants by placing it in the system prompt.
 * `@/ai/contexts/quality_metrics.md`
 * `@/ai/contexts/prompt_templates.md`
 * `@/ai/contexts/quick_start.md`
+* `@/ai/contexts/orchestration_protocol.md`
+* `@/ai/contexts/adoption_guide.md`
+* `@/ai/contexts/role_interactions.md`
+* `@/ai/contexts/observability_strategy.md`
+* `@/ai/contexts/api_governance.md`
+* `@/ai/contexts/distributed_systems_patterns.md`
+* `@/ai/contexts/feature_flag_strategy.md`
 
 ### Checklists
 
@@ -52,6 +59,10 @@ Claude or other assistants by placing it in the system prompt.
 * `@/ai/checklists/security_owasp_asvs_min.md`
 * `@/ai/checklists/gdpr_release_gate.md`
 * `@/ai/checklists/ux_ui_acceptance.md`
+* `@/ai/checklists/incident_checklist.md`
+* `@/ai/checklists/database_migration_checklist.md`
+* `@/ai/checklists/api_deprecation_checklist.md`
+* `@/ai/checklists/observability_checklist.md`
 
 ### Workflows
 
@@ -62,6 +73,11 @@ Claude or other assistants by placing it in the system prompt.
 * `@/ai/workflows/design_review.md`
 * `@/ai/workflows/security_review.md`
 * `@/ai/workflows/data_protection_impact_assessment.md`
+* `@/ai/workflows/incident_response.md`
+* `@/ai/workflows/postmortem.md`
+* `@/ai/workflows/capacity_planning.md`
+* `@/ai/workflows/database_migration.md`
+* `@/ai/workflows/api_deprecation.md`
 
 ## Rules
 
